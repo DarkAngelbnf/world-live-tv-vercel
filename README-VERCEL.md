@@ -68,7 +68,7 @@ never closes your search, and never takes you off the list.
    - `BASE_URL` — leave blank for the first deploy. After Vercel gives you
      your link (something like `world-live-tv-website.vercel.app`), you can
      add it here as `BASE_URL` and redeploy, but the site works without it.
-   - Leave the Stripe and AdMob fields blank — the site runs in demo mode
+   - Leave the Stripe and AdMob fields blank — the site runs in demo mode,
      with no charges, exactly like the SnapDeploy trial.
 5. **Tap Deploy.** Wait for it to say "Congratulations" / give you the link.
 6. **Open the link** Vercel gives you (it ends in `.vercel.app`). Check:
